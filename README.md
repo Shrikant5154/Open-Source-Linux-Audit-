@@ -1,6 +1,6 @@
 # Open Source Audit Project
 
-Name: Pulla Sai Shrikant 
+Name: Sai Shrikant 
 Reg Number:24BCE11030
 
 Software Chosen: Git
